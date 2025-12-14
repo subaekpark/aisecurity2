@@ -1,0 +1,54 @@
+# Default experiment configuration matching paper settings
+
+seed: 42
+num_clients: 10
+num_rounds: 100
+batch_size: 32
+learning_rate: 0.01
+local_epochs: 5
+iid: true
+aggregation_method: fedavg  # Options: fedavg, median, krum, trimmed_mean
+byzantine_robust: true
+
+# Domains to run experiments on
+domains:
+  - medical
+  - financial
+  - nlp
+  - vision
+
+# Dataset configurations
+datasets:
+  medical:
+    num_samples: 10000
+    num_features: 50
+    num_classes: 5
+  
+  financial:
+    num_samples: 284807
+    num_features: 28
+    num_classes: 2
+  
+  nlp:
+    dataset_name: imdb
+    num_samples: 50000
+    max_length: 512
+    num_classes: 2
+  
+  vision:
+    dataset_name: CIFAR10
+    data_path: ./data
+    num_classes: 10
+
+# Model configurations
+model:
+  hidden_dims: [128, 64]
+  embed_dim: 128
+  num_filters: 100
+
+# Privacy configurations
+privacy:
+  base_epsilon: 1.0
+  delta: 1e-5
+  max_grad_norm: 1.0
+

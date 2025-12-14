@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data
+data/
+*.csv
+*.pkl
+*.h5
+*.hdf5
+
+# Large dataset files (over 50MB)
+src/datasets/*.tar.gz
+src/datasets/*.zip
+src/datasets/NLP_Large_Movie_dataset_aclImdb_v1/
+src/datasets/cifar-10-python/
+src/datasets/archive_credit_card_fraud_detection_dataset2023/
+src/datasets/archive_daiabet/
+src/datasets/breast+cancer+wisconsin+diagnostic/
+
+# Results
+results/
+*.png
+*.pdf
+*.log
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Experiments
+wandb/
+tensorboard/
+

@@ -1,0 +1,7 @@
+# Git attributes to prevent large files from being committed
+*.tar.gz filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+src/datasets/NLP_Large_Movie_dataset_aclImdb_v1/ -text
+src/datasets/cifar-10-python/ -text
+src/datasets/archive_credit_card_fraud_detection_dataset2023/ -text
+
